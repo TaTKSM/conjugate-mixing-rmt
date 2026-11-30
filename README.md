@@ -1,5 +1,5 @@
 # Complex Product Random Matrices with Conjugate Mixing: From Quartic to Sextic Spectral Laws
-arXiv
+<https://arxiv.org/abs/2611.36954>
 
 # Author
 Takuya Kanazawa (Kobe Gakuin University)
